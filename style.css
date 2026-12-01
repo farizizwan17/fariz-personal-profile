@@ -1,0 +1,1325 @@
+/* =========================================
+   MY PERSONAL WEBSITE
+   ICE BLUE ABSTRACT WAVE THEME
+   MEDIUM PATTERN DESIGN
+========================================= */
+
+
+/* =========================
+   1. GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333f50;
+    line-height: 1.6;
+
+    background-color: #d9eafa;
+
+    background-image:
+        radial-gradient(
+            ellipse at 0% 20%,
+            #a9cde9 0%,
+            transparent 42%
+        ),
+        radial-gradient(
+            ellipse at 100% 40%,
+            #b9d8ef 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            #ffffff 0%,
+            transparent 45%
+        ),
+        linear-gradient(
+            135deg,
+            #dcebf8,
+            #c7dff1,
+            #edf5fc
+        );
+
+    background-attachment: fixed;
+    background-size: cover;
+    position: relative;
+}
+
+
+/* =========================
+   2. ABSTRACT BACKGROUND
+========================= */
+
+body::before {
+    content: "";
+    position: fixed;
+
+    width: 480px;
+    height: 480px;
+
+    top: 180px;
+    left: -180px;
+
+    background: rgba(255,255,255,0.35);
+
+    border-radius: 45% 55% 60% 40%;
+
+    filter: blur(2px);
+    transform: rotate(35deg);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+
+    width: 550px;
+    height: 550px;
+
+    right: -220px;
+    bottom: -180px;
+
+    background: rgba(255,255,255,0.40);
+
+    border-radius: 55% 45% 35% 65%;
+
+    filter: blur(3px);
+    transform: rotate(-30deg);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* =========================
+   3. CONTAINER
+========================= */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+/* =========================
+   4. TOP BAR
+========================= */
+
+.top-bar {
+    background-color: #0c2745;
+    color: white;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.top-table {
+    border-collapse: collapse;
+}
+
+.top-table td {
+    padding: 2px 0;
+}
+
+
+
+/* =========================
+   5. HEADER
+   GEOMETRIC ABSTRACT DESIGN
+========================= */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Geometric background pattern */
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background-image:
+        linear-gradient(
+            55deg,
+            transparent 49.5%,
+            rgba(52,120,173,0.20) 49.8%,
+            rgba(52,120,173,0.20) 50.2%,
+            transparent 50.5%
+        ),
+        linear-gradient(
+            125deg,
+            transparent 49.5%,
+            rgba(52,120,173,0.18) 49.8%,
+            rgba(52,120,173,0.18) 50.2%,
+            transparent 50.5%
+        ),
+        linear-gradient(
+            90deg,
+            transparent 49.7%,
+            rgba(52,120,173,0.13) 50%,
+            transparent 50.3%
+        );
+
+    background-size:
+        115px 115px,
+        115px 115px,
+        115px 115px;
+
+    opacity: 0.8;
+
+    /* Fade pattern towards bottom */
+
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        rgba(0,0,0,0.8) 35%,
+        transparent 100%
+    );
+
+    mask-image: linear-gradient(
+        to bottom,
+        black 0%,
+        rgba(0,0,0,0.8) 35%,
+        transparent 100%
+    );
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Header content */
+
+.header-table {
+    border-collapse: collapse;
+    position: relative;
+    z-index: 1;
+}
+
+.header-table td {
+    vertical-align: middle;
+    padding: 5px;
+}
+
+/* Remove P logo and its table cell */
+
+header .logo {
+    display: none;
+}
+
+header .header-table td:has(.logo) {
+    display: none;
+}
+
+/* Website title */
+
+header h1 {
+    color: #123e69;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    color: #78889b;
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.header-date {
+    color: #123e69;
+    font-size: 12px;
+}
+
+.header-date p {
+    color: #8290a0;
+}
+
+
+/* =========================
+   6. NAVIGATION
+========================= */
+
+nav {
+    background-color: #123e69;
+}
+
+.nav-table {
+    border-collapse: collapse;
+}
+
+.nav-table td {
+    text-align: center;
+    padding: 0;
+}
+
+.nav-table a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 16px 5px;
+    transition: 0.3s;
+}
+
+.nav-table a:hover,
+.nav-table a.active {
+    background-color: #3478ad;
+}
+
+.nav-table a.active {
+    border-bottom: 3px solid #dce7f2;
+}
+
+
+/* =========================
+   7. ANNOUNCEMENT
+========================= */
+
+.announcement {
+    background-color: #dce7f2;
+    color: #123e69;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+
+/* =========================
+   8. MAIN CONTENT
+========================= */
+
+main {
+    padding-bottom: 20px;
+    position: relative;
+    background: transparent;
+}
+
+.breadcrumb {
+    font-size: 11px;
+    color: #8492a3;
+    padding: 12px 0;
+}
+
+
+/* =========================
+   9. HOME BANNER
+========================= */
+
+.banner {
+    min-height: 220px;
+
+    background: linear-gradient(
+        110deg,
+        #0c2745,
+        #245b8d
+    );
+
+    display: flex;
+    align-items: center;
+
+    padding: 30px 45px;
+    color: white;
+}
+
+.banner-content {
+    max-width: 620px;
+}
+
+.banner-small {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #c9dced;
+}
+
+.banner h2 {
+    font-size: 34px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.banner-content > p:not(.banner-small) {
+    font-size: 14px;
+    color: #e0eaf4;
+    margin-bottom: 15px;
+    max-width: 520px;
+}
+
+.banner-button {
+    display: inline-block;
+    background-color: white;
+    color: #123e69;
+    text-decoration: none;
+    padding: 11px 20px;
+    font-size: 11px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.banner-button:hover {
+    background-color: #dce7f2;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+}
+
+
+/* =========================
+   10. CONTENT SECTIONS
+========================= */
+
+.content-section {
+    margin-top: 18px;
+    padding: 15px 20px;
+    background-color: rgba(255,255,255,0.12);
+}
+
+.section-title {
+    color: #123e69;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+}
+
+.title-line {
+    width: 65px;
+    height: 3px;
+    background-color: #3478ad;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #78889b;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   11. PROFILE TABLE
+========================= */
+
+.profile-table {
+    border-collapse: collapse;
+    background-color: transparent;
+}
+
+.profile-table td {
+    padding: 10px;
+    vertical-align: middle;
+}
+
+.profile-picture {
+    width: 165px;
+    height: 175px;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.profile-description {
+    padding-left: 35px !important;
+}
+
+.blue-label {
+    color: #3478ad;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.profile-description h2 {
+    color: #123e69;
+    font-size: 22px;
+    margin: 5px 0 8px;
+}
+
+.profile-description p {
+    color: #64748b;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: #245b8d;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   12. MENU TABLE
+========================= */
+
+.menu-table {
+    border-collapse: separate;
+    border-spacing: 10px;
+    background-color: transparent;
+}
+
+.menu-table td {
+    width: 50%;
+    background-color: rgba(255,255,255,0.8);
+    border: 1px solid #dce3ec;
+    padding: 14px 18px;
+    vertical-align: top;
+}
+
+.menu-number {
+    color: #477eae;
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 3px;
+}
+
+.menu-table h3 {
+    color: #123e69;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.menu-table p {
+    color: #78889b;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.menu-table a {
+    color: #245b8d;
+    font-size: 11px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu-table a:hover {
+    color: #0c2745;
+}
+
+
+/* =========================
+   13. FOOTER
+========================= */
+
+footer {
+    background-color: #0c2745;
+    color: white;
+    padding: 18px 0;
+}
+
+.footer-table {
+    border-collapse: collapse;
+}
+
+.footer-table td {
+    padding: 5px;
+    vertical-align: middle;
+}
+
+footer h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    color: #c2d0df;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   14. INNER PAGE DESIGN
+========================================= */
+
+.page-banner {
+    background: linear-gradient(
+        110deg,
+        #0c2745,
+        #245b8d
+    );
+
+    color: white;
+    padding: 25px 35px;
+    margin-bottom: 22px;
+}
+
+.page-banner h2 {
+    font-size: 28px;
+    margin: 5px 0;
+}
+
+.page-banner p {
+    color: #dce7f2;
+    font-size: 13px;
+}
+
+.page-content {
+    background: transparent;
+    padding: 15px 5px 30px;
+}
+
+.page-heading {
+    color: #123e69;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.page-text {
+    color: #65758a;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+
+/* =========================
+   15. CONTENT TABLE
+========================= */
+
+.content-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+.content-table td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.content-image {
+    width: 100%;
+    max-width: 260px;
+    height: 190px;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+
+/* =========================
+   16. INFORMATION BOX
+========================= */
+
+.info-box {
+    background: rgba(255,255,255,0.8);
+    border: 1px solid #dce3ec;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.info-box h3 {
+    color: #123e69;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.info-box p {
+    color: #65758a;
+    font-size: 13px;
+}
+
+.section-gap {
+    margin-top: 28px;
+}
+
+
+/* =========================
+   17. TIMELINE
+========================= */
+
+.timeline-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.timeline-table td {
+    padding: 14px;
+    border-bottom: 1px solid #d5deea;
+    vertical-align: middle;
+}
+
+.timeline-year {
+    color: #245b8d;
+    font-weight: bold;
+    width: 120px;
+}
+
+
+/* =========================
+   18. MEMBER & HOBBY CARDS
+========================= */
+
+.member-grid,
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.member-card,
+.hobby-card {
+    background: rgba(255,255,255,0.85);
+    border: 1px solid #dce3ec;
+    padding: 15px;
+    text-align: center;
+}
+
+.member-card img,
+.hobby-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.member-card h3,
+.hobby-card h3 {
+    color: #123e69;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.member-card p,
+.hobby-card p {
+    color: #65758a;
+    font-size: 12px;
+}
+
+
+/* =========================
+   19. MEDIA SECTION
+========================= */
+
+.media-box {
+    background: white;
+    border: 1px solid #dce3ec;
+    padding: 18px;
+    margin-bottom: 18px;
+}
+
+.media-box h3 {
+    color: #123e69;
+    margin-bottom: 10px;
+}
+
+.media-box audio,
+.media-box video {
+    width: 100%;
+    max-width: 600px;
+}
+
+
+/* =========================
+   20. GALLERY
+========================= */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid #dce3ec;
+    padding: 8px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item p {
+    color: #123e69;
+    font-size: 12px;
+    text-align: center;
+    padding: 8px 3px;
+}
+
+
+/* =========================================
+   21. SOFT SHADOW & HOVER EFFECT
+========================================= */
+
+.member-card,
+.hobby-card,
+.gallery-item,
+.info-box,
+.media-box,
+.menu-table td {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.member-card:hover,
+.hobby-card:hover,
+.gallery-item:hover,
+.info-box:hover,
+.media-box:hover,
+.menu-table td:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 22px rgba(12,39,69,0.12);
+
+    border-color: #b6cfe5;
+}
+
+
+/* =========================
+   22. IMAGE HOVER EFFECT
+========================= */
+
+.profile-picture,
+.content-image,
+.member-card img,
+.hobby-card img,
+.gallery-item img {
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.member-card img:hover,
+.hobby-card img:hover,
+.gallery-item img:hover,
+.content-image:hover,
+.profile-picture:hover {
+    transform: scale(1.04);
+    box-shadow: 0 7px 18px rgba(12,39,69,0.15);
+}
+
+
+/* =========================
+   23. ROUNDED CORNERS
+========================= */
+
+.member-card,
+.hobby-card,
+.gallery-item,
+.info-box,
+.media-box {
+    border-radius: 5px;
+}
+
+.member-card img,
+.hobby-card img,
+.gallery-item img {
+    border-radius: 4px;
+}
+
+
+/* =========================
+   24. TEXT SELECTION
+========================= */
+
+::selection {
+    background-color: #245b8d;
+    color: white;
+}
+
+
+/* =========================================
+   25. RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .header-date {
+        display: none;
+    }
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    /* Navigation */
+
+    .nav-table,
+    .nav-table tbody,
+    .nav-table tr {
+        display: block;
+        width: 100%;
+    }
+
+    .nav-table tr {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .nav-table td {
+        width: 25%;
+    }
+
+    .nav-table a {
+        font-size: 10px;
+        padding: 12px 3px;
+    }
+
+    /* Home banner */
+
+    .banner {
+        padding: 25px 20px;
+        min-height: 200px;
+    }
+
+    .banner h2 {
+        font-size: 28px;
+    }
+
+    /* Content */
+
+    .content-section {
+        padding: 12px 5px;
+    }
+
+    /* Profile */
+
+    .profile-table,
+    .profile-table tbody,
+    .profile-table tr,
+    .profile-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .profile-table td {
+        text-align: center;
+    }
+
+    .profile-description {
+        padding: 20px !important;
+    }
+
+    .profile-picture {
+        max-width: 100%;
+    }
+
+    /* Menu */
+
+    .menu-table,
+    .menu-table tbody,
+    .menu-table tr,
+    .menu-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .menu-table {
+        border-spacing: 0;
+    }
+
+    .menu-table td {
+        margin-bottom: 15px;
+    }
+
+    /* Footer */
+
+    .footer-table,
+    .footer-table tbody,
+    .footer-table tr,
+    .footer-table td {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer-table td {
+        margin-bottom: 10px;
+    }
+
+    /* Inner pages */
+
+    .page-banner {
+        padding: 22px;
+    }
+
+    .page-banner h2 {
+        font-size: 23px;
+    }
+
+    .content-table,
+    .content-table tbody,
+    .content-table tr,
+    .content-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .content-table td {
+        text-align: center;
+    }
+
+    /* Grid */
+
+    .member-grid,
+    .hobby-grid,
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline-year {
+        width: auto;
+    }
+
+    .gallery-item img {
+        height: 130px;
+    }
+}
+
+
+/* =========================================
+   26. SMALL MOBILE SCREEN
+========================================= */
+
+@media screen and (max-width: 450px) {
+
+    .member-grid,
+    .hobby-grid,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .banner h2 {
+        font-size: 25px;
+    }
+
+    .page-banner h2 {
+        font-size: 21px;
+    }
+
+}
+
+
+/* =========================================
+   END OF STYLESHEET
+========================================= */
+
+
+/* =========================================
+   27. HEADER GEOMETRIC + ABSTRACT WAVE
+========================================= */
+
+/* Abstract wave decoration */
+
+header::after {
+    content: "";
+    position: absolute;
+
+    width: 480px;
+    height: 230px;
+
+    right: -100px;
+    bottom: -155px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(169,205,233,0.65),
+        rgba(52,120,173,0.18),
+        rgba(220,235,248,0.55)
+    );
+
+    border-radius: 55% 45% 0 0;
+
+    transform: rotate(-12deg);
+
+    box-shadow:
+        -25px -12px 0 rgba(52,120,173,0.08),
+        -50px -24px 0 rgba(169,205,233,0.15);
+
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* Additional geometric decoration */
+
+header::before {
+    opacity: 0.9;
+}
+
+/* Keep header content above decoration */
+
+.header-table {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================
+   28. BACK & NEXT PAGE NAVIGATION
+========================================= */
+
+.page-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 35px;
+    padding: 20px 0;
+
+    border-top: 1px solid #cbdbea;
+}
+
+/* Navigation buttons */
+
+.back-button,
+.next-button {
+    display: inline-block;
+
+    padding: 11px 25px;
+
+    background: #123e69;
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+
+    border: 1px solid #123e69;
+    border-radius: 5px;
+
+    transition: all 0.3s ease;
+}
+
+/* Next button */
+
+.next-button {
+    background: #3478ad;
+    border-color: #3478ad;
+}
+
+/* Hover effect */
+
+.back-button:hover,
+.next-button:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 7px 16px rgba(12,39,69,0.18);
+
+    background: #0c2745;
+    border-color: #0c2745;
+}
+
+/* Back button hover */
+
+.back-button:hover {
+    background: #3478ad;
+    border-color: #3478ad;
+}
+
+
+/* =========================================
+   29. MOBILE NAVIGATION
+========================================= */
+
+@media screen and (max-width: 450px) {
+
+    .page-navigation {
+        margin-top: 25px;
+        padding: 18px 0;
+    }
+
+    .back-button,
+    .next-button {
+        padding: 10px 17px;
+        font-size: 11px;
+    }
+
+    header::after {
+        width: 300px;
+        height: 170px;
+
+        right: -120px;
+        bottom: -120px;
+    }
+
+}
+
+
+
+/* =========================================
+   30. PERSONAL PAGE BANNER GEOMETRIC PATTERN
+========================================= */
+
+.page-banner {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Geometric pattern */
+
+.page-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background-image:
+        linear-gradient(
+            45deg,
+            transparent 48%,
+            rgba(255,255,255,0.13) 49%,
+            rgba(255,255,255,0.13) 50%,
+            transparent 51%
+        ),
+        linear-gradient(
+            -45deg,
+            transparent 48%,
+            rgba(255,255,255,0.12) 49%,
+            rgba(255,255,255,0.12) 50%,
+            transparent 51%
+        ),
+        radial-gradient(
+            circle,
+            rgba(255,255,255,0.22) 2px,
+            transparent 3px
+        );
+
+    background-size:
+        65px 65px,
+        65px 65px,
+        35px 35px;
+
+    opacity: 0.8;
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Keep banner text visible */
+
+.page-banner h2,
+.page-banner p {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* =========================================
+   30. UNIVERSAL IMAGE POPUP
+========================================= */
+
+/* All clickable content images */
+
+main img {
+    cursor: pointer;
+}
+
+/* Remove zoom effect on hover */
+
+main img.popup-image-trigger:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* Popup background */
+
+.image-popup {
+    display: none;
+    position: fixed;
+    z-index: 99999;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(5, 20, 40, 0.90);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px;
+}
+
+/* Show popup */
+
+.image-popup.show {
+    display: flex;
+}
+
+/* Popup image */
+
+.image-popup img {
+    max-width: 85%;
+    max-height: 85vh;
+
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    border: 5px solid white;
+    border-radius: 10px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+    cursor: default;
+}
+
+/* Close button */
+
+.popup-close {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+
+    color: white;
+    font-size: 38px;
+
+    background: none;
+    border: none;
+
+    cursor: pointer;
+}
+
+.popup-close:hover {
+    color: #a9cde9;
+}
+
+/* Mobile popup */
+
+@media (max-width: 600px) {
+
+    .image-popup {
+        padding: 15px;
+    }
+
+    .image-popup img {
+        max-width: 95%;
+        max-height: 80vh;
+    }
+
+    .popup-close {
+        top: 10px;
+        right: 20px;
+    }
+
+}

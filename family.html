@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Family</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* FAMILY PHOTO */
+
+        .info-box {
+            max-width: 650px;
+            margin: 20px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .family-images {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .family-images img {
+            width: 230px;
+            height: 170px;
+            object-fit: cover;
+            display: block;
+            border: 5px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+
+        .family-images img:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 12px 25px rgba(80,150,200,0.35);
+            border-color: #a8d8f0;
+        }
+
+        .info-box h3 {
+            color: #17436b;
+            margin-top: 18px;
+        }
+
+        /* FAMILY MEMBERS CARD */
+
+        .member-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .member-card {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .member-card img {
+            width: 210px;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+            border: 5px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: all 0.3s ease;
+        }
+
+        .member-card img:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 12px 25px rgba(80,150,200,0.35);
+            border-color: #a8d8f0;
+        }
+
+        .member-card h3 {
+            font-size: 17px;
+            color: #17436b;
+            margin: 15px 0 10px;
+        }
+
+        .member-card p {
+            font-size: 14px;
+            color: #64748b;
+            margin: 5px 0;
+            line-height: 1.5;
+        }
+
+        .member-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 22px rgba(80,150,200,0.18);
+        }
+
+        @media (max-width: 900px) {
+            .member-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .member-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .family-images img {
+                width: 210px;
+                height: 160px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <table class="top-table" width="100%">
+                <tr>
+                    <td>☎ Contact: 013-2172859</td>
+                    <td align="right">✉ farizizwann59@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- WEBSITE HEADER -->
+    <header>
+        <div class="container">
+
+            <table class="header-table" width="100%">
+                <tr>
+                    <td width="75">
+                        <div class="logo">P</div>
+                    </td>
+
+                    <td>
+                        <h1>MY PERSONAL WEBSITE</h1>
+                        <p class="subtitle">
+                            PERSONAL PORTFOLIO & LIFE JOURNEY
+                        </p>
+                    </td>
+
+                    </tr>
+            </table>
+
+        </div>
+    </header>
+
+    <!-- NAVIGATION MENU -->
+    <nav>
+        <div class="container">
+
+            <table class="nav-table" width="100%">
+                <tr>
+                    <td><a href="index.html">HOME</a></td>
+                    <td><a href="personal.html">PERSONAL</a></td>
+                    <td><a href="education.html">EDUCATION</a></td>
+                    <td><a href="family.html" class="active">FAMILY</a></td>
+                    <td><a href="friends.html">FRIENDS</a></td>
+                    <td><a href="hobbies.html">HOBBIES</a></td>
+                    <td><a href="interest.html">INTEREST</a></td>
+                    <td><a href="gallery.html">GALLERY</a></td>
+                </tr>
+            </table>
+
+        </div>
+    </nav>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <div class="container">
+            <marquee>
+                🌟 WELCOME TO MY PERSONAL WEBSITE 🌟
+
+            EXPLORE MY LIFE, MY JOURNEY AND MY STORY 🌟
+
+            </marquee>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <p class="breadcrumb">HOME / FAMILY</p>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <h2>MY FAMILY</h2>
+            <p>Meet the people who are always important in my life.</p>
+        </section>
+
+        <!-- FAMILY CONTENT -->
+        <section class="page-content">
+
+            <h2 class="page-heading">MY BELOVED FAMILY</h2>
+
+            <div class="title-line"></div>
+
+            <p class="page-text">
+                My family is one of the most important parts
+                of my life. They always support and encourage me.
+            </p>
+
+            <!-- FAMILY PHOTO -->
+            <div class="info-box">
+
+                <div class="family-images">
+
+                    <img src="image/my family 1.jpg"
+                         alt="My Family">
+
+                    <img src="image/my family 2.jpg"
+                         alt="My Family 2">
+
+                </div>
+
+                <h3>MY FAMILY PHOTO</h3>
+
+                <p>
+                    A special picture of my beloved family and my grandfather
+                    for the memories we share together.
+                </p>
+
+            </div>
+
+            <!-- FAMILY MEMBERS -->
+            <h2 class="page-heading section-gap">
+                FAMILY MEMBERS
+            </h2>
+
+            <div class="title-line"></div>
+
+            <div class="member-grid">
+
+                <!-- FATHER -->
+                <div class="member-card">
+
+                    <img src="image/father.jpg" alt="Father">
+
+                    <h3>FATHER</h3>
+
+                    <p>Mohd Yusni</p>
+
+                    <p>Lovely Dad</p>
+
+                </div>
+
+                <!-- MOTHER -->
+                <div class="member-card">
+
+                    <img src="image/mother.jpg" alt="Mother">
+
+                    <h3>MOTHER</h3>
+
+                    <p>NorFazlinda</p>
+
+                    <p>Lovely Mom</p>
+
+                </div>
+
+                <!-- SISTER -->
+                <div class="member-card">
+
+                    <img src="image/sister.jpg" alt="Sister">
+
+                    <h3>SIBLINGS</h3>
+
+                    <p>Fariza Irdina</p>
+
+                    <p>Sister</p>
+
+                </div>
+
+                <!-- BROTHER -->
+                <div class="member-card">
+
+                    <img src="image/brother.jpg" alt="Brother">
+
+                    <h3>SIBLINGS</h3>
+
+                    <p>Faiq Izzat</p>
+
+                    <p>Brother</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+		
+<!-- PAGE NAVIGATION -->
+
+<div class="page-navigation">
+
+    <a href="education.html" class="back-button">
+        ← BACK
+    </a>
+
+    <a href="friends.html" class="next-button">
+        NEXT →
+    </a>
+
+</div>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="container">
+
+            <table class="footer-table" width="100%">
+                <tr>
+
+                    <td>
+                        <h3>MY PERSONAL WEBSITE</h3>
+                        <p>A journey through my life and experiences.</p>
+                    </td>
+
+                    <td align="right">
+                        <p>© 2026 My Personal Website</p>
+                      
+                    </td>
+
+                </tr>
+            </table>
+
+        </div>
+
+    </footer>
+
+	
+		
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+</body>
+</html>
+
+</body>
+</html>
+

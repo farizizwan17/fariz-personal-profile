@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Details</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- PROFILE CARD STYLE -->
+    <style>
+
+        /* ABOUT MYSELF TABLE */
+        .about-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .about-table td {
+            vertical-align: middle;
+        }
+
+        /* PROFILE CARD */
+        .profile-card {
+            max-width: 320px;
+            margin: 25px 0;
+            padding: 20px;
+            text-align: center;
+
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        /* PROFILE IMAGE */
+        .profile-card img {
+            width: 210px;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+
+            border: 5px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        /* IMAGE HOVER */
+        .profile-card img:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 12px 25px rgba(80, 150, 200, 0.35);
+            border-color: #a8d8f0;
+        }
+
+        /* CARD HOVER */
+        .profile-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 22px rgba(80, 150, 200, 0.18);
+        }
+
+        /* INTRODUCTION TEXT */
+        .about-intro {
+            padding: 20px 25px;
+        }
+
+        .about-intro h2 {
+            color: #367da8;
+            margin-bottom: 15px;
+        }
+
+        .about-intro .page-text {
+            line-height: 1.8;
+        }
+
+        /* VIDEO AND PERSONAL INFORMATION */
+        .video-info-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            align-items: stretch;
+            margin-top: 20px;
+        }
+
+        .video-info-box {
+            background: #ffffff;
+            border: 1px solid #dceefa;
+            border-radius: 10px;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .video-info-box .page-heading {
+            margin-top: 0;
+        }
+
+        .introduction-video video {
+            width: 100%;
+            max-height: 280px;
+            border-radius: 8px;
+            display: block;
+            background: #000000;
+        }
+
+        .video-caption {
+            text-align: center;
+            color: #64748b;
+            font-size: 14px;
+            margin-top: 12px;
+        }
+
+        /* PERSONAL INFORMATION LIST */
+        .personal-info-list p {
+            padding: 9px 0;
+            margin: 0;
+            border-bottom: 1px solid #e5edf4;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .personal-info-list p:last-child {
+            border-bottom: none;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 700px) {
+
+            .about-table,
+            .about-table tbody,
+            .about-table tr,
+            .about-table td {
+                display: block;
+                width: 100%;
+            }
+
+            .profile-card {
+                margin: 20px auto;
+            }
+
+            .about-intro {
+                padding: 10px;
+            }
+
+            .video-info-container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <table class="top-table" width="100%">
+                <tr>
+                    <td>☎ Contact: 013-2172859</td>
+                    <td align="right">✉ farizizwann59@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+
+            <table class="header-table">
+                <tr>
+                    <td>
+                        <div class="logo">P</div>
+                    </td>
+
+                    <td>
+                        <h1>MY PERSONAL WEBSITE</h1>
+                        <p class="subtitle">PERSONAL PROFILE & BACKGROUND</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+
+            <table class="nav-table" width="100%">
+                <tr>
+                    <td><a href="index.html">HOME</a></td>
+                    <td><a href="personal.html" class="active">PERSONAL</a></td>
+                    <td><a href="education.html">EDUCATION</a></td>
+                    <td><a href="family.html">FAMILY</a></td>
+                    <td><a href="friends.html">FRIENDS</a></td>
+                    <td><a href="hobbies.html">HOBBIES</a></td>
+                    <td><a href="interest.html">INTEREST</a></td>
+                    <td><a href="gallery.html">GALLERY</a></td>
+                </tr>
+            </table>
+
+        </div>
+    </nav>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <div class="container">
+            <marquee>
+                🌟 WELCOME TO MY PERSONAL WEBSITE 🌟
+
+            EXPLORE MY LIFE, MY JOURNEY AND MY STORY 🌟
+
+            </marquee>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <p class="breadcrumb">HOME / PERSONAL DETAILS</p>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <h2>PERSONAL DETAILS</h2>
+            <p>Get to know more about my personal background.</p>
+        </section>
+
+        <section class="page-content">
+
+            <!-- ABOUT MYSELF -->
+            <h2 class="page-heading">ABOUT MYSELF</h2>
+
+            <div class="title-line"></div>
+
+            <table class="about-table">
+
+                <tr>
+
+                    <!-- LEFT SIDE: PROFILE IMAGE -->
+                    <td width="35%" align="center">
+
+                        <div class="profile-card">
+
+                            <img src="image/personal 1.jpg"
+                                 alt="My Profile">
+
+                        </div>
+
+                    </td>
+
+                    <!-- RIGHT SIDE: INTRODUCTION -->
+                    <td width="65%">
+
+                        <div class="about-intro">
+
+                            <h2>HELLO, I'M FARIZ!</h2>
+
+                            <p class="page-text">
+                                Hello! My name is Muhamad Fariz Izwan
+                                Bin Mohd Yusni.
+                                I am from Kuala Nerang, Kedah.
+                                I would like to introduce myself
+                                through this personal website.
+                            </p>
+
+                            <p class="page-text">
+                                I am currently studying at
+                                Universiti Teknologi MARA (UiTM) Kedah
+                                in the Faculty of Information Science.
+                                I enjoy learning new things and
+                                exploring different experiences.
+                            </p>
+
+                        </div>
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+            <!-- VIDEO AND PERSONAL INFORMATION -->
+            <div class="section-gap">
+
+                <div class="video-info-container">
+
+                    <!-- LEFT SIDE: INTRODUCTION VIDEO -->
+                    <div class="video-info-box">
+
+                        <h2 class="page-heading">
+                            MY INTRODUCTION VIDEO
+                        </h2>
+
+                        <div class="title-line"></div>
+
+                        <p class="page-text">
+                            Watch my introduction video to know more
+                            about myself, my background and my interests.
+                        </p>
+
+                        <div class="introduction-video">
+
+                            <video controls>
+                                <source src="video/introduction video.mp4"
+                                        type="video/mp4">
+
+                                Your browser does not support HTML5 video.
+                            </video>
+
+                            <p class="video-caption">
+                                A Short Introduction About Myself
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT SIDE: PERSONAL INFORMATION -->
+                    <div class="video-info-box">
+
+                        <h2 class="page-heading">
+                            MY PERSONAL INFORMATION
+                        </h2>
+
+                        <div class="title-line"></div>
+
+                        <div class="personal-info-list">
+
+                            <p>
+                                <b>Full Name:</b><br>
+                                Muhamad Fariz Izwan Bin Mohd Yusni
+                            </p>
+
+                            <p>
+                                <b>Nickname:</b> Izz
+                            </p>
+
+                            <p>
+                                <b>Date of Birth:</b> 08 03 2006
+                            </p>
+
+                            <p>
+                                <b>Place of Birth:</b><br>
+                                Hospital Seberang Jaya Pulau Pinang
+                            </p>
+
+                            <p>
+                                <b>Hometown:</b><br>
+                                Kampung Kepala Batas, Mukim Pedu,
+                                06300 Kuala Nerang, Kedah
+                            </p>
+
+                            <p>
+                                <b>Nationality:</b> Malaysian
+                            </p>
+
+                            <p>
+                                <b>Current Institution:</b> UiTM Kedah
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PAGE NAVIGATION -->
+        <div class="page-navigation">
+
+            <a href="index.html" class="back-button">
+                ← BACK
+            </a>
+
+            <a href="education.html" class="next-button">
+                NEXT →
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <table class="footer-table" width="100%">
+                <tr>
+                    <td>
+                        <h3>MY PERSONAL WEBSITE</h3>
+                        <p>Personal Profile & Background</p>
+                    </td>
+
+                    <td align="right">
+                        <p>Copyright © 2026 | All Rights Reserved</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </footer>
+
+		
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+</body>
+</html>
+
+
+</body>
+</html>

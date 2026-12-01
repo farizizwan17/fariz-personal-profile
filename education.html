@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Education</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- EDUCATION CARD & IMAGE STYLE -->
+    <style>
+
+        /* EDUCATION GRID */
+        .education-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* EDUCATION CARD */
+        .education-card {
+            text-align: center;
+            padding: 20px;
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        /* EDUCATION IMAGE */
+        .education-card img {
+            width: 210px;
+            height: 210px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 15px;
+
+            border: 5px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        /* IMAGE HOVER EFFECT */
+        .education-card img:hover {
+            transform: translateY(-8px) scale(1.04);
+            box-shadow: 0 12px 25px rgba(80, 150, 200, 0.35);
+            border-color: #a8d8f0;
+        }
+
+        /* CARD HOVER EFFECT */
+        .education-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 22px rgba(80, 150, 200, 0.18);
+        }
+
+        /* CARD HEADING */
+        .education-card h3 {
+            color: #367da8;
+            margin-bottom: 12px;
+        }
+
+        /* CARD DESCRIPTION */
+        .education-card p {
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        /* EDUCATION LEVEL */
+        .education-level {
+            display: inline-block;
+            background: #dceefa;
+            color: #367da8;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 700px) {
+            .education-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .education-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <table class="top-table" width="100%">
+                <tr>
+                    <td>☎ Contact: 013-2172859</td>
+                    <td align="right">✉ farizizwann59@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+
+            <table class="header-table">
+                <tr>
+                    <td>
+                        <div class="logo">P</div>
+                    </td>
+
+                    <td>
+                        <h1>MY PERSONAL WEBSITE</h1>
+                        <p class="subtitle">PERSONAL PROFILE & BACKGROUND</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+
+            <table class="nav-table" width="100%">
+                <tr>
+                    <td><a href="index.html">HOME</a></td>
+                    <td><a href="personal.html">PERSONAL</a></td>
+                    <td><a href="education.html" class="active">EDUCATION</a></td>
+                    <td><a href="family.html">FAMILY</a></td>
+                    <td><a href="friends.html">FRIENDS</a></td>
+                    <td><a href="hobbies.html">HOBBIES</a></td>
+                    <td><a href="interest.html">INTEREST</a></td>
+                    <td><a href="gallery.html">GALLERY</a></td>
+                </tr>
+            </table>
+
+        </div>
+    </nav>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <div class="container">
+            <marquee>
+                🌟 WELCOME TO MY PERSONAL WEBSITE 🌟
+
+            EXPLORE MY LIFE, MY JOURNEY AND MY STORY 🌟
+
+            </marquee>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <p class="breadcrumb">HOME / EDUCATION</p>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <h2>MY EDUCATION</h2>
+            <p>Discover my academic background and educational journey.</p>
+        </section>
+
+        <!-- EDUCATION CONTENT -->
+        <section class="page-content">
+
+            <h2 class="page-heading">EDUCATIONAL BACKGROUND</h2>
+
+            <div class="title-line"></div>
+
+            <p class="page-text">
+                Education has played an important role in my life.
+                Here is a summary of my educational journey.
+            </p>
+
+            <!-- EDUCATION CARDS -->
+            <div class="education-grid">
+
+                <!-- PRIMARY SCHOOL -->
+                <div class="education-card">
+
+                    <span class="education-level">
+                        PRIMARY EDUCATION
+                    </span>
+
+                    <img src="image/school 1.jpg"
+                         alt="Primary School">
+
+                    <h3>Primary School</h3>
+
+                    <p>
+                        My primary school is SK Datin Fatimah.I got  journey and early education,
+                        This was where I started learning new things
+                        and building my basic knowledge.
+                    </p>
+
+                </div>
+
+                <!-- SECONDARY SCHOOL -->
+                <div class="education-card">
+
+                    <span class="education-level">
+                        SECONDARY EDUCATION
+                    </span>
+
+                    <img src="image/school 2.jpg"
+                         alt="Secondary School">
+
+                    <h3>Secondary School</h3>
+
+                    <p>
+                        My secondary school is Maktab Mahmud Padang Terap (MMPT). 
+			I have a lot of experience and memories with my friends.
+                        I gained more knowledge, experience and
+                        unforgettable memories during this time.
+                    </p>
+
+                </div>
+
+                <!-- UNIVERSITY -->
+                <div class="education-card">
+
+                    <span class="education-level">
+                        HIGHER EDUCATION
+                    </span>
+
+                    <img src="image/school 3.jpg"
+                         alt="University">
+
+                    <h3>Universiti Teknologi MARA (UiTM)</h3>
+
+                    <p>
+                        My current academic journey at UiTM Kedah.
+                        I continue to improve my knowledge,
+                        skills and prepare for my future.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+		
+<!-- PAGE NAVIGATION -->
+
+<div class="page-navigation">
+
+    <a href="personal.html" class="back-button">
+        ← BACK
+    </a>
+
+    <a href="family.html" class="next-button">
+        NEXT →
+    </a>
+
+</div>
+
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <table class="footer-table" width="100%">
+                <tr>
+                    <td>
+                        <h3>MY PERSONAL WEBSITE</h3>
+                        <p>Personal Profile & Background</p>
+                    </td>
+
+                    <td align="right">
+                        <p>Copyright © 2026 | All Rights Reserved</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </footer>
+
+
+		
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+</body>
+</html>
+
+
+</body>
+</html>

@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Interest</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- INTEREST & SONG CARD STYLE -->
+    <style>
+
+        /* INTEREST GRID */
+        .interest-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin-top: 25px;
+            align-items: stretch;
+        }
+
+        /* INTEREST CARD */
+        .interest-card {
+            text-align: center;
+            padding: 16px;
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        /* TWO FOOD IMAGES IN ONE CARD */
+        .food-image-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .food-image-row img {
+            width: calc(50% - 6px);
+            height: 155px;
+            object-fit: contain;
+            display: block;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s ease;
+        }
+
+        /* DRINK IMAGE */
+        .interest-card > img {
+            width: 100%;
+            max-width: 300px;
+            height: 155px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 12px;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s ease;
+        }
+
+        /* SONG GRID - THREE SONGS IN ONE ROW */
+        .song-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+            margin-top: 22px;
+        }
+
+        /* SONG CARD */
+        .song-card {
+            text-align: center;
+            padding: 14px;
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            min-width: 0;
+        }
+
+        /* SONG IMAGE */
+        .song-card img {
+            width: 100%;
+            max-width: 155px;
+            height: 145px;
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 12px;
+            border: 4px solid white;
+            border-radius: 12px;
+            padding: 4px;
+            background: #dceefa;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+            transition: all 0.3s ease;
+        }
+
+        /* IMAGE HOVER EFFECT */
+        .interest-card img:hover,
+        .food-image-row img:hover,
+        .song-card img:hover {
+            transform: translateY(-5px) scale(1.03);
+            box-shadow: 0 10px 20px rgba(80, 150, 200, 0.3);
+            border-color: #a8d8f0;
+        }
+
+        /* CARD HOVER EFFECT */
+        .interest-card:hover,
+        .song-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 22px rgba(80, 150, 200, 0.18);
+        }
+
+        /* CARD HEADING */
+        .interest-card h3,
+        .song-card h3 {
+            color: #367da8;
+            margin-bottom: 10px;
+        }
+
+        .song-card h3 {
+            font-size: 17px;
+        }
+
+        /* AUDIO PLAYER */
+        .song-card audio {
+            width: 100%;
+            max-width: 100%;
+            margin-top: 10px;
+            display: block;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 700px) {
+            .interest-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .song-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 480px) {
+            .song-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .food-image-row img {
+                height: 125px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <table class="top-table" width="100%">
+                <tr>
+                    <td>☎ Contact: 013-2172859</td>
+                    <td align="right">✉ farizizwann59@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <table class="header-table">
+                <tr>
+                    <td>
+                        <div class="logo">P</div>
+                    </td>
+                    <td>
+                        <h1>MY PERSONAL WEBSITE</h1>
+                        <p class="subtitle">PERSONAL PROFILE & BACKGROUND</p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+            <table class="nav-table" width="100%">
+                <tr>
+                    <td><a href="index.html">HOME</a></td>
+                    <td><a href="personal.html">PERSONAL</a></td>
+                    <td><a href="education.html">EDUCATION</a></td>
+                    <td><a href="family.html">FAMILY</a></td>
+                    <td><a href="friends.html">FRIENDS</a></td>
+                    <td><a href="hobbies.html">HOBBIES</a></td>
+                    <td><a href="interest.html" class="active">INTEREST</a></td>
+                    <td><a href="gallery.html">GALLERY</a></td>
+                </tr>
+            </table>
+        </div>
+    </nav>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <div class="container">
+            <marquee>
+                🌟 WELCOME TO MY PERSONAL WEBSITE 🌟
+                EXPLORE MY LIFE, MY JOURNEY AND MY STORY 🌟
+            </marquee>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <p class="breadcrumb">HOME / PERSONAL INTEREST</p>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <h2>MY PERSONAL INTEREST</h2>
+            <p>Discover the things that inspire and interest me.</p>
+        </section>
+
+        
+<!-- INTEREST CONTENT -->
+<section class="page-content">
+
+    <!-- MY FAVOURITE INTERESTS -->
+    <h2 class="page-heading">MY FAVOURITE INTERESTS</h2>
+
+    <div class="title-line"></div>
+
+    <p class="page-text">
+        Everyone has their own interests.
+        I enjoy exploring things that make
+        me happy and motivate me.
+    </p>
+
+    <!-- INTEREST CARDS -->
+    <div class="interest-grid">
+
+        <!-- FAVOURITE FOOD -->
+        <div class="interest-card">
+
+            <h3>My Favourite Food</h3>
+
+            <div class="food-image-row">
+
+                <img src="image/food 1.jpg"
+                     alt="Chicken Rice">
+
+                <img src="image/food 2.jpg"
+                     alt="Ayam Penyet">
+
+            </div>
+
+            <p class="page-text">
+                I enjoy eating chicken rice and ayam
+                penyet because they are delicious and
+                among my favourite dishes.
+            </p>
+
+        </div>
+
+        <!-- FAVOURITE DRINK -->
+        <div class="interest-card">
+
+            <h3>My Favourite Drink</h3>
+
+            <div class="food-image-row">
+
+                <img src="image/drink 1.jpg"
+                     alt="Favourite Drink 1">
+
+                <img src="image/drink 2.jpg"
+                     alt="Favourite Drink 2">
+
+            </div>
+
+            <p class="page-text">
+                I enjoy drinking my favourite drinks
+                when I have free time and feel stressed.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+                </div>
+
+            </div>
+
+            <!-- FAVOURITE SONGS -->
+            <div class="section-gap">
+
+                <h2 class="page-heading">MY FAVOURITE SONGS</h2>
+
+                <div class="title-line"></div>
+
+                <p class="page-text">
+                    Music is one of the things I enjoy.
+                    Here are three of my favourite songs.
+                </p>
+
+                <!-- SONG CARDS -->
+                <div class="song-grid">
+
+                    <!-- SONG 1 -->
+                    <div class="song-card">
+
+                        <img src="image/song 1.jpg"
+                             alt="Peluang Kedua Cover">
+
+                        <h3>Peluang Kedua</h3>
+
+                        <p class="page-text">
+                            This is one of my favourite songs.
+                            I enjoy listening to it during
+                            my free time.
+                        </p>
+
+                        <audio controls>
+                            <source src="audio/peluang kedua.mp3"
+                                    type="audio/mpeg">
+                        </audio>
+
+                    </div>
+
+                    <!-- SONG 2 -->
+                    <div class="song-card">
+
+                        <img src="image/song 2.jpg"
+                             alt="Untukmu Selamanya Cover">
+
+                        <h3>Untukmu Selamanya</h3>
+
+                        <p class="page-text">
+                            I like this song because of its
+                            melody and meaning. It is enjoyable
+                            to listen to.
+                        </p>
+
+                        <audio controls>
+                            <source src="audio/untukmu selamanya.mp3"
+                                    type="audio/mpeg">
+                        </audio>
+
+                    </div>
+
+                    <!-- SONG 3 -->
+                    <div class="song-card">
+
+                        <img src="image/song 3.jpg"
+                             alt="Song 3 Cover">
+
+                        <h3>Potret</h3>
+
+                        <p class="page-text">
+                            This song is also one of my
+                            band because I enjoy
+                            its melody.
+                        </p>
+
+                        <audio controls>
+                            <source src="audio/potret.mp3"
+                                    type="audio/mpeg">
+                        </audio>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PAGE NAVIGATION -->
+        <div class="page-navigation">
+
+            <a href="hobbies.html" class="back-button">
+                ← BACK
+            </a>
+
+            <a href="gallery.html" class="next-button">
+                NEXT →
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <table class="footer-table" width="100%">
+                <tr>
+                    <td>
+                        <h3>MY PERSONAL WEBSITE</h3>
+                        <p>Personal Profile & Background</p>
+                    </td>
+
+                    <td align="right">
+                        <p>Copyright © 2026 | All Rights Reserved</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </footer>
+
+		
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+</body>
+</html>
+
+
+</body>
+</html>

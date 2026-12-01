@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Gallery</title>
+
+    <!-- CONNECT CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GALLERY CARD STYLE -->
+    <style>
+
+        /* GALLERY GRID */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        /* GALLERY CARD */
+        .gallery-item {
+            text-align: center;
+            padding: 18px;
+
+            background: linear-gradient(135deg, #ffffff, #edf8ff);
+            border: 1px solid #dceefa;
+            border-radius: 15px;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+
+        /* GALLERY IMAGE FRAME */
+        .gallery-item img {
+            width: 100%;
+            height: 230px;
+
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 15px;
+
+            padding: 7px;
+            background: #ffffff;
+
+            border: 5px solid white;
+            border-radius: 12px;
+
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        /* IMAGE HOVER EFFECT */
+        .gallery-item img:hover {
+            transform: scale(1.04);
+            box-shadow: 0 12px 25px rgba(80, 150, 200, 0.35);
+            border-color: #a8d8f0;
+        }
+
+        /* CARD HOVER EFFECT */
+        .gallery-item:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 22px rgba(80, 150, 200, 0.18);
+        }
+
+        /* GALLERY CAPTION */
+        .gallery-item p {
+            color: #367da8;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin: 8px 0 2px;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 900px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item img {
+                height: 250px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOP INFORMATION BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <table class="top-table" width="100%">
+                <tr>
+                    <td>☎ Contact: 013-2172859</td>
+                    <td align="right">✉ farizizwann59@gmail.com</td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+
+            <table class="header-table">
+                <tr>
+                    <td>
+                        <div class="logo">P</div>
+                    </td>
+
+                    <td>
+                        <h1>MY PERSONAL WEBSITE</h1>
+                        <p class="subtitle">PERSONAL PROFILE & BACKGROUND</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="container">
+
+            <table class="nav-table" width="100%">
+                <tr>
+                    <td><a href="index.html">HOME</a></td>
+                    <td><a href="personal.html">PERSONAL</a></td>
+                    <td><a href="education.html">EDUCATION</a></td>
+                    <td><a href="family.html">FAMILY</a></td>
+                    <td><a href="friends.html">FRIENDS</a></td>
+                    <td><a href="hobbies.html">HOBBIES</a></td>
+                    <td><a href="interest.html">INTEREST</a></td>
+                    <td><a href="gallery.html" class="active">GALLERY</a></td>
+                </tr>
+            </table>
+
+        </div>
+    </nav>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <div class="container">
+            <marquee>
+                  🌟 WELCOME TO MY PERSONAL WEBSITE 🌟
+
+            EXPLORE MY LIFE, MY JOURNEY AND MY STORY 🌟
+          </marquee>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <p class="breadcrumb">HOME / GALLERY</p>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <h2>MY GALLERY</h2>
+            <p>A collection of pictures and memorable moments.</p>
+        </section>
+
+        <!-- GALLERY CONTENT -->
+        <section class="page-content">
+
+            <h2 class="page-heading">PHOTO COLLECTION</h2>
+
+            <div class="title-line"></div>
+
+            <p class="page-text">
+                Welcome to my photo gallery.
+                This section contains some of my favourite
+                pictures, random moments and unforgettable memories.
+            </p>
+
+            <!-- PHOTO GALLERY -->
+            <div class="gallery-grid">
+
+                <div class="gallery-item">
+                    <img src="image/good time.jpg" alt="Photo 1">
+                    <p>GOOD TIMES</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/random moment.jpg" alt="Photo 2">
+                    <p>RANDOM PICTURE</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/captured moment.jpg" alt="Photo 3">
+                    <p>CAPTURED MOMENTS</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/beautiful day.jpg" alt="Photo 4">
+                    <p>BEAUTIFUL DAY</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/little memories.jpg" alt="Photo 5">
+                    <p>LITTLE MEMORIES</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/just moment.jpg" alt="Photo 6">
+                    <p>JUST A MOMENT</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/unforgettable.jpg" alt="Photo 7">
+                    <p>UNFORGETTABLE</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/photo diary.jpg" alt="Photo 8">
+                    <p>PHOTO DIARY</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="image/random shot.jpg" alt="Photo 9">
+                    <p>RANDOM SHOTS</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PAGE NAVIGATION -->
+        <div class="page-navigation">
+
+            <a href="interest.html" class="back-button">
+                ← BACK
+            </a>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+
+            <table class="footer-table" width="100%">
+                <tr>
+                    <td>
+                        <h3>MY PERSONAL WEBSITE</h3>
+                        <p>Personal Profile & Background</p>
+                    </td>
+
+                    <td align="right">
+                        <p>Copyright © 2026 | All Rights Reserved</p>
+                    </td>
+                </tr>
+            </table>
+
+        </div>
+    </footer>
+
+
+		
+<!-- UNIVERSAL IMAGE POPUP -->
+
+<div class="image-popup" id="imagePopup">
+
+    <button class="popup-close"
+            onclick="closeImagePopup()">
+        &times;
+    </button>
+
+    <img id="popupImage" src="" alt="Popup Image">
+
+</div>
+
+<script>
+
+/* DETECT ALL IMAGES */
+
+document.querySelectorAll("main img").forEach(function(image) {
+
+    image.classList.add("popup-image-trigger");
+
+    image.addEventListener("click", function() {
+
+        document.getElementById("popupImage").src = this.src;
+
+        document.getElementById("imagePopup").classList.add("show");
+
+    });
+
+});
+
+/* CLOSE POPUP */
+
+function closeImagePopup() {
+
+    document.getElementById("imagePopup").classList.remove("show");
+
+}
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.getElementById("imagePopup").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeImagePopup();
+    }
+
+});
+
+/* ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImagePopup();
+    }
+
+});
+
+</script>
+</body>
+</html>
+
+
+</body>
+</html>
+
+
